@@ -1,0 +1,26 @@
+# ---- Secrets & credentials (NEVER commit) ----
+.env
+credentials.json
+token.json
+auth.json
+
+# ---- Runtime data ----
+receipts/*
+!receipts/.gitkeep
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- OS / editor cruft ----
+.DS_Store
+**/.DS_Store
+
+# ---- Logs ----
+*.log
+
+# ---- Claude Code local settings (machine-specific) ----
+.claude/settings.local.json

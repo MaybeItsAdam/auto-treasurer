@@ -1,0 +1,10 @@
+Flask
+playwright
+pydantic
+Pillow
+pillow-heif
+python-dotenv
+google-auth
+google-auth-oauthlib
+google-api-python-client
+anthropic
